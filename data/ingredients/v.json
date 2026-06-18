@@ -1,0 +1,80 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "count": 2,
+  "generated_at": "2026-06-18",
+  "items": [
+    {
+      "aliases": [],
+      "category": "flavoring",
+      "id": "vanilla-extract",
+      "kind": "store_bought_product",
+      "name": "Vanilla Extract",
+      "nutrients": {
+        "added_sugars": 12.0,
+        "calcium": 0.011,
+        "calories": 288.0,
+        "carbohydrates": 12.65,
+        "cholesterol": 0.0,
+        "dietary_fiber": 0.0,
+        "folate": 0.0,
+        "iron": 0.00012,
+        "magnesium": 0.012,
+        "potassium": 0.148,
+        "protein": 0.06,
+        "saturated_fat": 0.01,
+        "sodium": 0.009,
+        "sugars": 12.65,
+        "total_fat": 0.06,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "zinc": 0.0
+      },
+      "notes": "Contains alcohol; use only as a flavoring value reference."
+    },
+    {
+      "aliases": [
+        "distilled vinegar"
+      ],
+      "category": "condiment",
+      "id": "vinegar",
+      "kind": "ingredient",
+      "name": "Vinegar",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.006,
+        "calories": 18.0,
+        "carbohydrates": 0.04,
+        "cholesterol": 0.0,
+        "dietary_fiber": 0.0,
+        "folate": 0.0,
+        "iron": 3e-05,
+        "magnesium": 0.001,
+        "potassium": 0.002,
+        "protein": 0.0,
+        "saturated_fat": 0.0,
+        "sodium": 0.002,
+        "sugars": 0.04,
+        "total_fat": 0.0,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "zinc": 0.0
+      }
+    }
+  ],
+  "letter": "v",
+  "schema": "nutricheck-data-v1.ingredients",
+  "unit_rule": "All nutrient values are per 100 g. Mass nutrient values are stored in grams; calories are stored in kcal."
+}

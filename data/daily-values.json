@@ -1,0 +1,133 @@
+{
+  "calorie_reference_kcal": 2000,
+  "daily_values": {
+    "added_sugars": {
+      "amount_g": 50,
+      "display_amount": 50,
+      "display_unit": "g",
+      "label": "Added sugars"
+    },
+    "calcium": {
+      "amount_g": 1.3,
+      "display_amount": 1300,
+      "display_unit": "mg",
+      "label": "Calcium"
+    },
+    "carbohydrates": {
+      "amount_g": 275,
+      "display_amount": 275,
+      "display_unit": "g",
+      "label": "Total carbohydrate"
+    },
+    "cholesterol": {
+      "amount_g": 0.3,
+      "display_amount": 300,
+      "display_unit": "mg",
+      "label": "Cholesterol"
+    },
+    "dietary_fiber": {
+      "amount_g": 28,
+      "display_amount": 28,
+      "display_unit": "g",
+      "label": "Dietary fiber"
+    },
+    "folate": {
+      "amount_g": 0.0004,
+      "display_amount": 400,
+      "display_unit": "mcg",
+      "label": "Folate/Folic acid"
+    },
+    "iron": {
+      "amount_g": 0.018,
+      "display_amount": 18,
+      "display_unit": "mg",
+      "label": "Iron"
+    },
+    "magnesium": {
+      "amount_g": 0.42,
+      "display_amount": 420,
+      "display_unit": "mg",
+      "label": "Magnesium"
+    },
+    "potassium": {
+      "amount_g": 4.7,
+      "display_amount": 4700,
+      "display_unit": "mg",
+      "label": "Potassium"
+    },
+    "protein": {
+      "amount_g": 50,
+      "display_amount": 50,
+      "display_unit": "g",
+      "label": "Protein"
+    },
+    "saturated_fat": {
+      "amount_g": 20,
+      "display_amount": 20,
+      "display_unit": "g",
+      "label": "Saturated fat"
+    },
+    "sodium": {
+      "amount_g": 2.3,
+      "display_amount": 2300,
+      "display_unit": "mg",
+      "label": "Sodium"
+    },
+    "total_fat": {
+      "amount_g": 78,
+      "display_amount": 78,
+      "display_unit": "g",
+      "label": "Total fat"
+    },
+    "vitamin_a": {
+      "amount_g": 0.0009,
+      "display_amount": 900,
+      "display_unit": "mcg",
+      "label": "Vitamin A"
+    },
+    "vitamin_b12": {
+      "amount_g": 2.4e-06,
+      "display_amount": 2.4,
+      "display_unit": "mcg",
+      "label": "Vitamin B12"
+    },
+    "vitamin_c": {
+      "amount_g": 0.09,
+      "display_amount": 90,
+      "display_unit": "mg",
+      "label": "Vitamin C"
+    },
+    "vitamin_d": {
+      "amount_g": 2e-05,
+      "display_amount": 20,
+      "display_unit": "mcg",
+      "label": "Vitamin D"
+    },
+    "vitamin_e": {
+      "amount_g": 0.015,
+      "display_amount": 15,
+      "display_unit": "mg",
+      "label": "Vitamin E"
+    },
+    "vitamin_k": {
+      "amount_g": 0.00012,
+      "display_amount": 120,
+      "display_unit": "mcg",
+      "label": "Vitamin K"
+    },
+    "zinc": {
+      "amount_g": 0.011,
+      "display_amount": 11,
+      "display_unit": "mg",
+      "label": "Zinc"
+    }
+  },
+  "generated_at": "2026-06-18",
+  "profile": "FDA Daily Values for adults and children 4 years and older; converted to grams for app calculations.",
+  "schema": "nutricheck-data-v1.daily_values",
+  "source": {
+    "name": "FDA: Daily Value on the Nutrition and Supplement Facts Labels",
+    "url": "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+  },
+  "unit_rule": "All daily value amount_g fields are grams per day. Calories are stored separately as calorie_reference_kcal."
+}

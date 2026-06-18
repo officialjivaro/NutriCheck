@@ -1,0 +1,79 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "count": 2,
+  "generated_at": "2026-06-18",
+  "items": [
+    {
+      "aliases": [],
+      "category": "thickener",
+      "id": "xanthan-gum",
+      "kind": "store_bought_product",
+      "name": "Xanthan Gum",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.0,
+        "calories": 333.0,
+        "carbohydrates": 77.8,
+        "cholesterol": 0.0,
+        "dietary_fiber": 77.8,
+        "folate": 0.0,
+        "iron": 0.0,
+        "magnesium": 0.0,
+        "potassium": 0.0,
+        "protein": 0.0,
+        "saturated_fat": 0.0,
+        "sodium": 3.0,
+        "sugars": 0.0,
+        "total_fat": 0.0,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "zinc": 0.0
+      },
+      "notes": "Functional thickener; values vary by brand."
+    },
+    {
+      "aliases": [],
+      "category": "sweetener",
+      "id": "xylitol",
+      "kind": "store_bought_product",
+      "name": "Xylitol",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.0,
+        "calories": 240.0,
+        "carbohydrates": 100.0,
+        "cholesterol": 0.0,
+        "dietary_fiber": 0.0,
+        "folate": 0.0,
+        "iron": 0.0,
+        "magnesium": 0.0,
+        "potassium": 0.0,
+        "protein": 0.0,
+        "saturated_fat": 0.0,
+        "sodium": 0.0,
+        "sugars": 0.0,
+        "total_fat": 0.0,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "zinc": 0.0
+      },
+      "notes": "Sugar alcohol. Store safely away from pets."
+    }
+  ],
+  "letter": "x",
+  "schema": "nutricheck-data-v1.ingredients",
+  "unit_rule": "All nutrient values are per 100 g. Mass nutrient values are stored in grams; calories are stored in kcal."
+}

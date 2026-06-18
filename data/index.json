@@ -1,0 +1,45 @@
+{
+  "base_raw_url": "https://raw.githubusercontent.com/officialjivaro/NutriCheck/main",
+  "counts": {
+    "ingredient_files": 26,
+    "items": 113,
+    "nutrients": 23
+  },
+  "files": {
+    "daily_values": "data/daily-values.json",
+    "ingredients": {
+      "a": "data/ingredients/a.json",
+      "b": "data/ingredients/b.json",
+      "c": "data/ingredients/c.json",
+      "d": "data/ingredients/d.json",
+      "e": "data/ingredients/e.json",
+      "f": "data/ingredients/f.json",
+      "g": "data/ingredients/g.json",
+      "h": "data/ingredients/h.json",
+      "i": "data/ingredients/i.json",
+      "j": "data/ingredients/j.json",
+      "k": "data/ingredients/k.json",
+      "l": "data/ingredients/l.json",
+      "m": "data/ingredients/m.json",
+      "n": "data/ingredients/n.json",
+      "o": "data/ingredients/o.json",
+      "p": "data/ingredients/p.json",
+      "q": "data/ingredients/q.json",
+      "r": "data/ingredients/r.json",
+      "s": "data/ingredients/s.json",
+      "t": "data/ingredients/t.json",
+      "u": "data/ingredients/u.json",
+      "v": "data/ingredients/v.json",
+      "w": "data/ingredients/w.json",
+      "x": "data/ingredients/x.json",
+      "y": "data/ingredients/y.json",
+      "z": "data/ingredients/z.json"
+    },
+    "nutrients": "data/nutrients.json",
+    "search_index": "data/search-index.json"
+  },
+  "generated_at": "2026-06-18",
+  "repo": "officialjivaro/NutriCheck",
+  "schema": "nutricheck-data-v1.index",
+  "unit_rule": "Ingredient nutrient values are per 100 g. Mass values use grams; calories use kcal."
+}

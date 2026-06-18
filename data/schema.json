@@ -1,0 +1,18 @@
+{
+  "description": "NutriCheck repo data package schema guide.",
+  "generated_at": "2026-06-18",
+  "ingredient_item_shape": {
+    "id": "lowercase-slug",
+    "name": "display name",
+    "aliases": "array of alternative search names",
+    "category": "broad food/product category",
+    "kind": "ingredient or store_bought_product",
+    "nutrients": "object keyed by nutrient id; values are per 100 g",
+    "notes": "optional free-text note"
+  },
+  "schema": "nutricheck-data-v1.schema",
+  "value_units": {
+    "calories": "kcal per 100 g",
+    "all_other_nutrients": "grams per 100 g"
+  }
+}

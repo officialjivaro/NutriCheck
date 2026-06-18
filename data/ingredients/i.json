@@ -1,0 +1,79 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "count": 2,
+  "generated_at": "2026-06-18",
+  "items": [
+    {
+      "aliases": [
+        "vanilla ice cream"
+      ],
+      "category": "dessert",
+      "id": "ice-cream",
+      "kind": "store_bought_product",
+      "name": "Ice Cream",
+      "nutrients": {
+        "added_sugars": 16.0,
+        "calcium": 0.128,
+        "calories": 207.0,
+        "carbohydrates": 23.6,
+        "cholesterol": 0.044,
+        "dietary_fiber": 0.7,
+        "folate": 0.0,
+        "iron": 9e-05,
+        "magnesium": 0.014,
+        "potassium": 0.199,
+        "protein": 3.5,
+        "saturated_fat": 6.8,
+        "sodium": 0.08,
+        "sugars": 21.2,
+        "total_fat": 11.0,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.000118,
+        "vitamin_b12": 3.9e-07,
+        "vitamin_c": 0.0,
+        "vitamin_d": 2e-07,
+        "vitamin_e": 0.0003,
+        "vitamin_k": 0.0,
+        "zinc": 0.00069
+      }
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "id": "iceberg-lettuce",
+      "kind": "ingredient",
+      "name": "Iceberg Lettuce",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.018,
+        "calories": 14.0,
+        "carbohydrates": 2.97,
+        "cholesterol": 0.0,
+        "dietary_fiber": 1.2,
+        "folate": 2.9e-05,
+        "iron": 0.00041,
+        "magnesium": 0.007,
+        "potassium": 0.141,
+        "protein": 0.9,
+        "saturated_fat": 0.018,
+        "sodium": 0.01,
+        "sugars": 1.97,
+        "total_fat": 0.14,
+        "trans_fat": 0.0,
+        "vitamin_a": 2.5e-05,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0028,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.00018,
+        "vitamin_k": 2.41e-05,
+        "zinc": 0.0
+      }
+    }
+  ],
+  "letter": "i",
+  "schema": "nutricheck-data-v1.ingredients",
+  "unit_rule": "All nutrient values are per 100 g. Mass nutrient values are stored in grams; calories are stored in kcal."
+}

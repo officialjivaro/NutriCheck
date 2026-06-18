@@ -1,0 +1,112 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "count": 3,
+  "generated_at": "2026-06-18",
+  "items": [
+    {
+      "aliases": [],
+      "category": "dairy",
+      "id": "feta-cheese",
+      "kind": "ingredient",
+      "name": "Feta Cheese",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.493,
+        "calories": 264.0,
+        "carbohydrates": 4.09,
+        "cholesterol": 0.089,
+        "dietary_fiber": 0.0,
+        "folate": 3.2e-05,
+        "iron": 0.00065,
+        "magnesium": 0.019,
+        "potassium": 0.062,
+        "protein": 14.21,
+        "saturated_fat": 14.95,
+        "sodium": 1.116,
+        "sugars": 4.09,
+        "total_fat": 21.28,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.000125,
+        "vitamin_b12": 1.69e-06,
+        "vitamin_c": 0.0,
+        "vitamin_d": 4e-07,
+        "vitamin_e": 0.00018,
+        "vitamin_k": 1.8e-06,
+        "zinc": 0.00288
+      }
+    },
+    {
+      "aliases": [],
+      "category": "nuts_and_seeds",
+      "id": "flaxseed",
+      "kind": "ingredient",
+      "name": "Flaxseed",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.255,
+        "calories": 534.0,
+        "carbohydrates": 28.88,
+        "cholesterol": 0.0,
+        "dietary_fiber": 27.3,
+        "folate": 8.7e-05,
+        "iron": 0.00573,
+        "magnesium": 0.392,
+        "potassium": 0.813,
+        "protein": 18.29,
+        "saturated_fat": 3.66,
+        "sodium": 0.03,
+        "sugars": 1.55,
+        "total_fat": 42.16,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0006,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.00031,
+        "vitamin_k": 4.3e-06,
+        "zinc": 0.00434
+      }
+    },
+    {
+      "aliases": [
+        "all-purpose flour",
+        "white flour"
+      ],
+      "category": "grain",
+      "id": "flour",
+      "kind": "ingredient",
+      "name": "Flour",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.015,
+        "calories": 364.0,
+        "carbohydrates": 76.31,
+        "cholesterol": 0.0,
+        "dietary_fiber": 2.7,
+        "folate": 0.000183,
+        "iron": 0.00464,
+        "magnesium": 0.022,
+        "potassium": 0.107,
+        "protein": 10.33,
+        "saturated_fat": 0.155,
+        "sodium": 0.002,
+        "sugars": 0.27,
+        "total_fat": 0.98,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 6e-05,
+        "vitamin_k": 3e-07,
+        "zinc": 0.0007
+      }
+    }
+  ],
+  "letter": "f",
+  "schema": "nutricheck-data-v1.ingredients",
+  "unit_rule": "All nutrient values are per 100 g. Mass nutrient values are stored in grams; calories are stored in kcal."
+}

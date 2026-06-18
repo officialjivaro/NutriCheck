@@ -1,0 +1,79 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "count": 2,
+  "generated_at": "2026-06-18",
+  "items": [
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "id": "jalapeno",
+      "kind": "ingredient",
+      "name": "Jalapeno",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.012,
+        "calories": 29.0,
+        "carbohydrates": 6.5,
+        "cholesterol": 0.0,
+        "dietary_fiber": 2.8,
+        "folate": 2.7e-05,
+        "iron": 0.00025,
+        "magnesium": 0.015,
+        "potassium": 0.248,
+        "protein": 0.91,
+        "saturated_fat": 0.092,
+        "sodium": 0.003,
+        "sugars": 4.12,
+        "total_fat": 0.37,
+        "trans_fat": 0.0,
+        "vitamin_a": 5.4e-05,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.1186,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.00358,
+        "vitamin_k": 1.85e-05,
+        "zinc": 0.0
+      }
+    },
+    {
+      "aliases": [
+        "strawberry jam"
+      ],
+      "category": "spread",
+      "id": "jam",
+      "kind": "store_bought_product",
+      "name": "Jam",
+      "nutrients": {
+        "added_sugars": 48.0,
+        "calcium": 0.02,
+        "calories": 278.0,
+        "carbohydrates": 68.86,
+        "cholesterol": 0.0,
+        "dietary_fiber": 1.1,
+        "folate": 0.0,
+        "iron": 0.00049,
+        "magnesium": 0.004,
+        "potassium": 0.077,
+        "protein": 0.37,
+        "saturated_fat": 0.01,
+        "sodium": 0.032,
+        "sugars": 48.5,
+        "total_fat": 0.07,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0088,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "zinc": 0.0
+      }
+    }
+  ],
+  "letter": "j",
+  "schema": "nutricheck-data-v1.ingredients",
+  "unit_rule": "All nutrient values are per 100 g. Mass nutrient values are stored in grams; calories are stored in kcal."
+}

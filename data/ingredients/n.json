@@ -1,0 +1,77 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "count": 2,
+  "generated_at": "2026-06-18",
+  "items": [
+    {
+      "aliases": [],
+      "category": "spread",
+      "id": "nutella",
+      "kind": "store_bought_product",
+      "name": "Nutella",
+      "nutrients": {
+        "added_sugars": 55.0,
+        "calcium": 0.108,
+        "calories": 539.0,
+        "carbohydrates": 57.5,
+        "cholesterol": 0.0,
+        "dietary_fiber": 6.3,
+        "folate": 0.0,
+        "iron": 0.0024,
+        "magnesium": 0.07,
+        "potassium": 0.45,
+        "protein": 6.3,
+        "saturated_fat": 10.6,
+        "sodium": 0.041,
+        "sugars": 56.3,
+        "total_fat": 30.9,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0022,
+        "vitamin_k": 0.0,
+        "zinc": 0.001
+      }
+    },
+    {
+      "aliases": [],
+      "category": "seasoning",
+      "id": "nutritional-yeast",
+      "kind": "store_bought_product",
+      "name": "Nutritional Yeast",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.067,
+        "calories": 325.0,
+        "carbohydrates": 40.4,
+        "cholesterol": 0.0,
+        "dietary_fiber": 20.2,
+        "folate": 0.00234,
+        "iron": 0.0027,
+        "magnesium": 0.18,
+        "potassium": 0.955,
+        "protein": 40.4,
+        "saturated_fat": 1.0,
+        "sodium": 0.05,
+        "sugars": 0.0,
+        "total_fat": 7.6,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 1.76e-05,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "zinc": 0.0079
+      }
+    }
+  ],
+  "letter": "n",
+  "schema": "nutricheck-data-v1.ingredients",
+  "unit_rule": "All nutrient values are per 100 g. Mass nutrient values are stored in grams; calories are stored in kcal."
+}

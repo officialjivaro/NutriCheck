@@ -1,0 +1,954 @@
+{
+  "count": 113,
+  "generated_at": "2026-06-18",
+  "items": [
+    {
+      "aliases": [
+        "almonds"
+      ],
+      "category": "nuts_and_seeds",
+      "file": "data/ingredients/a.json",
+      "id": "almond",
+      "kind": "ingredient",
+      "name": "Almond"
+    },
+    {
+      "aliases": [],
+      "category": "nuts_and_seeds",
+      "file": "data/ingredients/a.json",
+      "id": "almond-butter",
+      "kind": "ingredient",
+      "name": "Almond Butter"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/a.json",
+      "id": "apple",
+      "kind": "ingredient",
+      "name": "Apple"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/a.json",
+      "id": "apricot",
+      "kind": "ingredient",
+      "name": "Apricot"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/a.json",
+      "id": "asparagus",
+      "kind": "ingredient",
+      "name": "Asparagus"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/a.json",
+      "id": "avocado",
+      "kind": "ingredient",
+      "name": "Avocado"
+    },
+    {
+      "aliases": [],
+      "category": "meat",
+      "file": "data/ingredients/b.json",
+      "id": "bacon",
+      "kind": "ingredient",
+      "name": "Bacon"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/b.json",
+      "id": "banana",
+      "kind": "ingredient",
+      "name": "Banana"
+    },
+    {
+      "aliases": [],
+      "category": "grain",
+      "file": "data/ingredients/b.json",
+      "id": "barley",
+      "kind": "ingredient",
+      "name": "Barley"
+    },
+    {
+      "aliases": [],
+      "category": "meat",
+      "file": "data/ingredients/b.json",
+      "id": "beef",
+      "kind": "ingredient",
+      "name": "Beef"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/b.json",
+      "id": "bell-pepper",
+      "kind": "ingredient",
+      "name": "Bell Pepper"
+    },
+    {
+      "aliases": [],
+      "category": "legume",
+      "file": "data/ingredients/b.json",
+      "id": "black-beans",
+      "kind": "ingredient",
+      "name": "Black Beans"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/b.json",
+      "id": "blackberries",
+      "kind": "ingredient",
+      "name": "Blackberries"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/b.json",
+      "id": "blueberries",
+      "kind": "ingredient",
+      "name": "Blueberries"
+    },
+    {
+      "aliases": [
+        "white bread"
+      ],
+      "category": "bakery",
+      "file": "data/ingredients/b.json",
+      "id": "bread",
+      "kind": "store_bought_product",
+      "name": "Bread"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/b.json",
+      "id": "broccoli",
+      "kind": "ingredient",
+      "name": "Broccoli"
+    },
+    {
+      "aliases": [
+        "cooked brown rice"
+      ],
+      "category": "grain",
+      "file": "data/ingredients/b.json",
+      "id": "brown-rice",
+      "kind": "ingredient",
+      "name": "Brown Rice"
+    },
+    {
+      "aliases": [],
+      "category": "grain",
+      "file": "data/ingredients/b.json",
+      "id": "bulgur",
+      "kind": "ingredient",
+      "name": "Bulgur"
+    },
+    {
+      "aliases": [],
+      "category": "dairy",
+      "file": "data/ingredients/b.json",
+      "id": "butter",
+      "kind": "ingredient",
+      "name": "Butter"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/c.json",
+      "id": "carrot",
+      "kind": "ingredient",
+      "name": "Carrot"
+    },
+    {
+      "aliases": [],
+      "category": "nuts_and_seeds",
+      "file": "data/ingredients/c.json",
+      "id": "cashew",
+      "kind": "ingredient",
+      "name": "Cashew"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/c.json",
+      "id": "celery",
+      "kind": "ingredient",
+      "name": "Celery"
+    },
+    {
+      "aliases": [
+        "cheese"
+      ],
+      "category": "dairy",
+      "file": "data/ingredients/c.json",
+      "id": "cheddar-cheese",
+      "kind": "ingredient",
+      "name": "Cheddar Cheese"
+    },
+    {
+      "aliases": [],
+      "category": "nuts_and_seeds",
+      "file": "data/ingredients/c.json",
+      "id": "chia-seeds",
+      "kind": "ingredient",
+      "name": "Chia Seeds"
+    },
+    {
+      "aliases": [
+        "chicken"
+      ],
+      "category": "poultry",
+      "file": "data/ingredients/c.json",
+      "id": "chicken-breast",
+      "kind": "ingredient",
+      "name": "Chicken Breast"
+    },
+    {
+      "aliases": [],
+      "category": "legume",
+      "file": "data/ingredients/c.json",
+      "id": "chickpeas",
+      "kind": "ingredient",
+      "name": "Chickpeas"
+    },
+    {
+      "aliases": [],
+      "category": "spice",
+      "file": "data/ingredients/c.json",
+      "id": "cinnamon",
+      "kind": "ingredient",
+      "name": "Cinnamon"
+    },
+    {
+      "aliases": [
+        "coke",
+        "cola"
+      ],
+      "category": "drink",
+      "file": "data/ingredients/c.json",
+      "id": "coca-cola",
+      "kind": "store_bought_product",
+      "name": "Coca-Cola"
+    },
+    {
+      "aliases": [],
+      "category": "drink",
+      "file": "data/ingredients/c.json",
+      "id": "coconut-milk",
+      "kind": "store_bought_product",
+      "name": "Coconut Milk"
+    },
+    {
+      "aliases": [
+        "black coffee"
+      ],
+      "category": "drink",
+      "file": "data/ingredients/c.json",
+      "id": "coffee",
+      "kind": "ingredient",
+      "name": "Coffee"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/c.json",
+      "id": "cucumber",
+      "kind": "ingredient",
+      "name": "Cucumber"
+    },
+    {
+      "aliases": [],
+      "category": "candy",
+      "file": "data/ingredients/d.json",
+      "id": "dark-chocolate",
+      "kind": "store_bought_product",
+      "name": "Dark Chocolate"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/d.json",
+      "id": "dates",
+      "kind": "ingredient",
+      "name": "Dates"
+    },
+    {
+      "aliases": [],
+      "category": "herb",
+      "file": "data/ingredients/d.json",
+      "id": "dill",
+      "kind": "ingredient",
+      "name": "Dill"
+    },
+    {
+      "aliases": [],
+      "category": "chips",
+      "file": "data/ingredients/d.json",
+      "id": "doritos-nacho-cheese",
+      "kind": "store_bought_product",
+      "name": "Doritos Nacho Cheese"
+    },
+    {
+      "aliases": [],
+      "category": "legume",
+      "file": "data/ingredients/e.json",
+      "id": "edamame",
+      "kind": "ingredient",
+      "name": "Edamame"
+    },
+    {
+      "aliases": [],
+      "category": "egg",
+      "file": "data/ingredients/e.json",
+      "id": "egg",
+      "kind": "ingredient",
+      "name": "Egg"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/e.json",
+      "id": "eggplant",
+      "kind": "ingredient",
+      "name": "Eggplant"
+    },
+    {
+      "aliases": [],
+      "category": "dairy",
+      "file": "data/ingredients/f.json",
+      "id": "feta-cheese",
+      "kind": "ingredient",
+      "name": "Feta Cheese"
+    },
+    {
+      "aliases": [],
+      "category": "nuts_and_seeds",
+      "file": "data/ingredients/f.json",
+      "id": "flaxseed",
+      "kind": "ingredient",
+      "name": "Flaxseed"
+    },
+    {
+      "aliases": [
+        "all-purpose flour",
+        "white flour"
+      ],
+      "category": "grain",
+      "file": "data/ingredients/f.json",
+      "id": "flour",
+      "kind": "ingredient",
+      "name": "Flour"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/g.json",
+      "id": "garlic",
+      "kind": "ingredient",
+      "name": "Garlic"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/g.json",
+      "id": "ginger",
+      "kind": "ingredient",
+      "name": "Ginger"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/g.json",
+      "id": "grapes",
+      "kind": "ingredient",
+      "name": "Grapes"
+    },
+    {
+      "aliases": [
+        "plain greek yogurt"
+      ],
+      "category": "dairy",
+      "file": "data/ingredients/g.json",
+      "id": "greek-yogurt",
+      "kind": "store_bought_product",
+      "name": "Greek Yogurt"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/g.json",
+      "id": "green-beans",
+      "kind": "ingredient",
+      "name": "Green Beans"
+    },
+    {
+      "aliases": [],
+      "category": "meat",
+      "file": "data/ingredients/g.json",
+      "id": "ground-beef",
+      "kind": "ingredient",
+      "name": "Ground Beef"
+    },
+    {
+      "aliases": [],
+      "category": "meat",
+      "file": "data/ingredients/h.json",
+      "id": "ham",
+      "kind": "store_bought_product",
+      "name": "Ham"
+    },
+    {
+      "aliases": [],
+      "category": "nuts_and_seeds",
+      "file": "data/ingredients/h.json",
+      "id": "hazelnut",
+      "kind": "ingredient",
+      "name": "Hazelnut"
+    },
+    {
+      "aliases": [],
+      "category": "dairy",
+      "file": "data/ingredients/h.json",
+      "id": "heavy-cream",
+      "kind": "store_bought_product",
+      "name": "Heavy Cream"
+    },
+    {
+      "aliases": [],
+      "category": "sweetener",
+      "file": "data/ingredients/h.json",
+      "id": "honey",
+      "kind": "ingredient",
+      "name": "Honey"
+    },
+    {
+      "aliases": [
+        "vanilla ice cream"
+      ],
+      "category": "dessert",
+      "file": "data/ingredients/i.json",
+      "id": "ice-cream",
+      "kind": "store_bought_product",
+      "name": "Ice Cream"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/i.json",
+      "id": "iceberg-lettuce",
+      "kind": "ingredient",
+      "name": "Iceberg Lettuce"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/j.json",
+      "id": "jalapeno",
+      "kind": "ingredient",
+      "name": "Jalapeno"
+    },
+    {
+      "aliases": [
+        "strawberry jam"
+      ],
+      "category": "spread",
+      "file": "data/ingredients/j.json",
+      "id": "jam",
+      "kind": "store_bought_product",
+      "name": "Jam"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/k.json",
+      "id": "kale",
+      "kind": "ingredient",
+      "name": "Kale"
+    },
+    {
+      "aliases": [],
+      "category": "condiment",
+      "file": "data/ingredients/k.json",
+      "id": "ketchup",
+      "kind": "store_bought_product",
+      "name": "Ketchup"
+    },
+    {
+      "aliases": [],
+      "category": "legume",
+      "file": "data/ingredients/k.json",
+      "id": "kidney-beans",
+      "kind": "ingredient",
+      "name": "Kidney Beans"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/k.json",
+      "id": "kiwi",
+      "kind": "ingredient",
+      "name": "Kiwi"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/l.json",
+      "id": "lemon",
+      "kind": "ingredient",
+      "name": "Lemon"
+    },
+    {
+      "aliases": [],
+      "category": "legume",
+      "file": "data/ingredients/l.json",
+      "id": "lentils",
+      "kind": "ingredient",
+      "name": "Lentils"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/l.json",
+      "id": "lettuce",
+      "kind": "ingredient",
+      "name": "Lettuce"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/l.json",
+      "id": "lime",
+      "kind": "ingredient",
+      "name": "Lime"
+    },
+    {
+      "aliases": [
+        "m and ms",
+        "mms"
+      ],
+      "category": "candy",
+      "file": "data/ingredients/m.json",
+      "id": "m-and-ms",
+      "kind": "store_bought_product",
+      "name": "M&Ms"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/m.json",
+      "id": "mango",
+      "kind": "ingredient",
+      "name": "Mango"
+    },
+    {
+      "aliases": [],
+      "category": "condiment",
+      "file": "data/ingredients/m.json",
+      "id": "mayonnaise",
+      "kind": "store_bought_product",
+      "name": "Mayonnaise"
+    },
+    {
+      "aliases": [
+        "whole milk"
+      ],
+      "category": "dairy",
+      "file": "data/ingredients/m.json",
+      "id": "milk",
+      "kind": "store_bought_product",
+      "name": "Milk"
+    },
+    {
+      "aliases": [],
+      "category": "fungus",
+      "file": "data/ingredients/m.json",
+      "id": "mushroom",
+      "kind": "ingredient",
+      "name": "Mushroom"
+    },
+    {
+      "aliases": [],
+      "category": "spread",
+      "file": "data/ingredients/n.json",
+      "id": "nutella",
+      "kind": "store_bought_product",
+      "name": "Nutella"
+    },
+    {
+      "aliases": [],
+      "category": "seasoning",
+      "file": "data/ingredients/n.json",
+      "id": "nutritional-yeast",
+      "kind": "store_bought_product",
+      "name": "Nutritional Yeast"
+    },
+    {
+      "aliases": [
+        "rolled oats"
+      ],
+      "category": "grain",
+      "file": "data/ingredients/o.json",
+      "id": "oats",
+      "kind": "ingredient",
+      "name": "Oats"
+    },
+    {
+      "aliases": [],
+      "category": "oil",
+      "file": "data/ingredients/o.json",
+      "id": "olive-oil",
+      "kind": "ingredient",
+      "name": "Olive Oil"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/o.json",
+      "id": "onion",
+      "kind": "ingredient",
+      "name": "Onion"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/o.json",
+      "id": "orange",
+      "kind": "ingredient",
+      "name": "Orange"
+    },
+    {
+      "aliases": [
+        "oreo"
+      ],
+      "category": "cookies",
+      "file": "data/ingredients/o.json",
+      "id": "oreo-cookies",
+      "kind": "store_bought_product",
+      "name": "Oreo Cookies"
+    },
+    {
+      "aliases": [],
+      "category": "grain",
+      "file": "data/ingredients/p.json",
+      "id": "pasta",
+      "kind": "ingredient",
+      "name": "Pasta"
+    },
+    {
+      "aliases": [],
+      "category": "nuts_and_seeds",
+      "file": "data/ingredients/p.json",
+      "id": "peanut-butter",
+      "kind": "store_bought_product",
+      "name": "Peanut Butter"
+    },
+    {
+      "aliases": [],
+      "category": "nuts_and_seeds",
+      "file": "data/ingredients/p.json",
+      "id": "peanuts",
+      "kind": "ingredient",
+      "name": "Peanuts"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/p.json",
+      "id": "peas",
+      "kind": "ingredient",
+      "name": "Peas"
+    },
+    {
+      "aliases": [],
+      "category": "drink",
+      "file": "data/ingredients/p.json",
+      "id": "pepsi",
+      "kind": "store_bought_product",
+      "name": "Pepsi"
+    },
+    {
+      "aliases": [],
+      "category": "meat",
+      "file": "data/ingredients/p.json",
+      "id": "pork-chop",
+      "kind": "ingredient",
+      "name": "Pork Chop"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/p.json",
+      "id": "potato",
+      "kind": "ingredient",
+      "name": "Potato"
+    },
+    {
+      "aliases": [],
+      "category": "chips",
+      "file": "data/ingredients/p.json",
+      "id": "potato-chips",
+      "kind": "store_bought_product",
+      "name": "Potato Chips"
+    },
+    {
+      "aliases": [
+        "cooked quinoa"
+      ],
+      "category": "grain",
+      "file": "data/ingredients/q.json",
+      "id": "quinoa",
+      "kind": "ingredient",
+      "name": "Quinoa"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/r.json",
+      "id": "raisins",
+      "kind": "ingredient",
+      "name": "Raisins"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/r.json",
+      "id": "raspberries",
+      "kind": "ingredient",
+      "name": "Raspberries"
+    },
+    {
+      "aliases": [],
+      "category": "grain",
+      "file": "data/ingredients/r.json",
+      "id": "rice-noodles",
+      "kind": "store_bought_product",
+      "name": "Rice Noodles"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/r.json",
+      "id": "romaine-lettuce",
+      "kind": "ingredient",
+      "name": "Romaine Lettuce"
+    },
+    {
+      "aliases": [],
+      "category": "seafood",
+      "file": "data/ingredients/s.json",
+      "id": "salmon",
+      "kind": "ingredient",
+      "name": "Salmon"
+    },
+    {
+      "aliases": [],
+      "category": "seafood",
+      "file": "data/ingredients/s.json",
+      "id": "sardines",
+      "kind": "store_bought_product",
+      "name": "Sardines"
+    },
+    {
+      "aliases": [],
+      "category": "condiment",
+      "file": "data/ingredients/s.json",
+      "id": "soy-sauce",
+      "kind": "store_bought_product",
+      "name": "Soy Sauce"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/s.json",
+      "id": "spinach",
+      "kind": "ingredient",
+      "name": "Spinach"
+    },
+    {
+      "aliases": [
+        "beef steak"
+      ],
+      "category": "meat",
+      "file": "data/ingredients/s.json",
+      "id": "steak",
+      "kind": "ingredient",
+      "name": "Steak"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/s.json",
+      "id": "strawberries",
+      "kind": "ingredient",
+      "name": "Strawberries"
+    },
+    {
+      "aliases": [],
+      "category": "sweetener",
+      "file": "data/ingredients/s.json",
+      "id": "sugar",
+      "kind": "ingredient",
+      "name": "Sugar"
+    },
+    {
+      "aliases": [],
+      "category": "soy",
+      "file": "data/ingredients/t.json",
+      "id": "tofu",
+      "kind": "store_bought_product",
+      "name": "Tofu"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/t.json",
+      "id": "tomato",
+      "kind": "ingredient",
+      "name": "Tomato"
+    },
+    {
+      "aliases": [],
+      "category": "seafood",
+      "file": "data/ingredients/t.json",
+      "id": "tuna",
+      "kind": "store_bought_product",
+      "name": "Tuna"
+    },
+    {
+      "aliases": [],
+      "category": "poultry",
+      "file": "data/ingredients/t.json",
+      "id": "turkey-breast",
+      "kind": "ingredient",
+      "name": "Turkey Breast"
+    },
+    {
+      "aliases": [],
+      "category": "grain",
+      "file": "data/ingredients/u.json",
+      "id": "udon-noodles",
+      "kind": "store_bought_product",
+      "name": "Udon Noodles"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/u.json",
+      "id": "unsweetened-applesauce",
+      "kind": "store_bought_product",
+      "name": "Unsweetened Applesauce"
+    },
+    {
+      "aliases": [],
+      "category": "flavoring",
+      "file": "data/ingredients/v.json",
+      "id": "vanilla-extract",
+      "kind": "store_bought_product",
+      "name": "Vanilla Extract"
+    },
+    {
+      "aliases": [
+        "distilled vinegar"
+      ],
+      "category": "condiment",
+      "file": "data/ingredients/v.json",
+      "id": "vinegar",
+      "kind": "ingredient",
+      "name": "Vinegar"
+    },
+    {
+      "aliases": [],
+      "category": "nuts_and_seeds",
+      "file": "data/ingredients/w.json",
+      "id": "walnuts",
+      "kind": "ingredient",
+      "name": "Walnuts"
+    },
+    {
+      "aliases": [],
+      "category": "fruit",
+      "file": "data/ingredients/w.json",
+      "id": "watermelon",
+      "kind": "ingredient",
+      "name": "Watermelon"
+    },
+    {
+      "aliases": [],
+      "category": "protein_powder",
+      "file": "data/ingredients/w.json",
+      "id": "whey-protein-powder",
+      "kind": "store_bought_product",
+      "name": "Whey Protein Powder"
+    },
+    {
+      "aliases": [
+        "cooked white rice"
+      ],
+      "category": "grain",
+      "file": "data/ingredients/w.json",
+      "id": "white-rice",
+      "kind": "ingredient",
+      "name": "White Rice"
+    },
+    {
+      "aliases": [],
+      "category": "grain",
+      "file": "data/ingredients/w.json",
+      "id": "whole-wheat-flour",
+      "kind": "ingredient",
+      "name": "Whole Wheat Flour"
+    },
+    {
+      "aliases": [],
+      "category": "thickener",
+      "file": "data/ingredients/x.json",
+      "id": "xanthan-gum",
+      "kind": "store_bought_product",
+      "name": "Xanthan Gum"
+    },
+    {
+      "aliases": [],
+      "category": "sweetener",
+      "file": "data/ingredients/x.json",
+      "id": "xylitol",
+      "kind": "store_bought_product",
+      "name": "Xylitol"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/y.json",
+      "id": "yam",
+      "kind": "ingredient",
+      "name": "Yam"
+    },
+    {
+      "aliases": [
+        "plain yogurt"
+      ],
+      "category": "dairy",
+      "file": "data/ingredients/y.json",
+      "id": "yogurt",
+      "kind": "store_bought_product",
+      "name": "Yogurt"
+    },
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "file": "data/ingredients/z.json",
+      "id": "zucchini",
+      "kind": "ingredient",
+      "name": "Zucchini"
+    }
+  ],
+  "schema": "nutricheck-data-v1.search_index"
+}

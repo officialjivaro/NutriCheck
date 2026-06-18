@@ -1,0 +1,47 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "count": 1,
+  "generated_at": "2026-06-18",
+  "items": [
+    {
+      "aliases": [
+        "cooked quinoa"
+      ],
+      "category": "grain",
+      "id": "quinoa",
+      "kind": "ingredient",
+      "name": "Quinoa",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.017,
+        "calories": 120.0,
+        "carbohydrates": 21.3,
+        "cholesterol": 0.0,
+        "dietary_fiber": 2.8,
+        "folate": 4.2e-05,
+        "iron": 0.00149,
+        "magnesium": 0.064,
+        "potassium": 0.172,
+        "protein": 4.4,
+        "saturated_fat": 0.23,
+        "sodium": 0.007,
+        "sugars": 0.87,
+        "total_fat": 1.92,
+        "trans_fat": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.00063,
+        "vitamin_k": 0.0,
+        "zinc": 0.00109
+      }
+    }
+  ],
+  "letter": "q",
+  "schema": "nutricheck-data-v1.ingredients",
+  "unit_rule": "All nutrient values are per 100 g. Mass nutrient values are stored in grams; calories are stored in kcal."
+}

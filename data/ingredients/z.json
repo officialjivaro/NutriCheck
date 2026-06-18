@@ -1,0 +1,45 @@
+{
+  "basis": {
+    "amount": 100,
+    "unit": "g"
+  },
+  "count": 1,
+  "generated_at": "2026-06-18",
+  "items": [
+    {
+      "aliases": [],
+      "category": "vegetable",
+      "id": "zucchini",
+      "kind": "ingredient",
+      "name": "Zucchini",
+      "nutrients": {
+        "added_sugars": 0.0,
+        "calcium": 0.016,
+        "calories": 17.0,
+        "carbohydrates": 3.11,
+        "cholesterol": 0.0,
+        "dietary_fiber": 1.0,
+        "folate": 2.4e-05,
+        "iron": 0.00037,
+        "magnesium": 0.018,
+        "potassium": 0.261,
+        "protein": 1.21,
+        "saturated_fat": 0.084,
+        "sodium": 0.008,
+        "sugars": 2.5,
+        "total_fat": 0.32,
+        "trans_fat": 0.0,
+        "vitamin_a": 1e-05,
+        "vitamin_b12": 0.0,
+        "vitamin_c": 0.0179,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.00012,
+        "vitamin_k": 4.3e-06,
+        "zinc": 0.00032
+      }
+    }
+  ],
+  "letter": "z",
+  "schema": "nutricheck-data-v1.ingredients",
+  "unit_rule": "All nutrient values are per 100 g. Mass nutrient values are stored in grams; calories are stored in kcal."
+}

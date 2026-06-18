@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-06-18",
+  "nutrients": {
+    "added_sugars": {
+      "canonical_unit": "g",
+      "daily_value_key": "added_sugars",
+      "display_multiplier": 1,
+      "display_unit": "g",
+      "label": "Added sugars"
+    },
+    "calcium": {
+      "canonical_unit": "g",
+      "daily_value_key": "calcium",
+      "display_multiplier": 1000,
+      "display_unit": "mg",
+      "label": "Calcium"
+    },
+    "calories": {
+      "canonical_unit": "kcal",
+      "daily_value_key": null,
+      "display_multiplier": 1,
+      "display_unit": "kcal",
+      "label": "Calories"
+    },
+    "carbohydrates": {
+      "canonical_unit": "g",
+      "daily_value_key": "carbohydrates",
+      "display_multiplier": 1,
+      "display_unit": "g",
+      "label": "Total carbohydrate"
+    },
+    "cholesterol": {
+      "canonical_unit": "g",
+      "daily_value_key": "cholesterol",
+      "display_multiplier": 1000,
+      "display_unit": "mg",
+      "label": "Cholesterol"
+    },
+    "dietary_fiber": {
+      "canonical_unit": "g",
+      "daily_value_key": "dietary_fiber",
+      "display_multiplier": 1,
+      "display_unit": "g",
+      "label": "Dietary fiber"
+    },
+    "folate": {
+      "canonical_unit": "g",
+      "daily_value_key": "folate",
+      "display_multiplier": 1000000,
+      "display_unit": "mcg",
+      "label": "Folate/Folic acid"
+    },
+    "iron": {
+      "canonical_unit": "g",
+      "daily_value_key": "iron",
+      "display_multiplier": 1000,
+      "display_unit": "mg",
+      "label": "Iron"
+    },
+    "magnesium": {
+      "canonical_unit": "g",
+      "daily_value_key": "magnesium",
+      "display_multiplier": 1000,
+      "display_unit": "mg",
+      "label": "Magnesium"
+    },
+    "potassium": {
+      "canonical_unit": "g",
+      "daily_value_key": "potassium",
+      "display_multiplier": 1000,
+      "display_unit": "mg",
+      "label": "Potassium"
+    },
+    "protein": {
+      "canonical_unit": "g",
+      "daily_value_key": "protein",
+      "display_multiplier": 1,
+      "display_unit": "g",
+      "label": "Protein"
+    },
+    "saturated_fat": {
+      "canonical_unit": "g",
+      "daily_value_key": "saturated_fat",
+      "display_multiplier": 1,
+      "display_unit": "g",
+      "label": "Saturated fat"
+    },
+    "sodium": {
+      "canonical_unit": "g",
+      "daily_value_key": "sodium",
+      "display_multiplier": 1000,
+      "display_unit": "mg",
+      "label": "Sodium"
+    },
+    "sugars": {
+      "canonical_unit": "g",
+      "daily_value_key": null,
+      "display_multiplier": 1,
+      "display_unit": "g",
+      "label": "Total sugars"
+    },
+    "total_fat": {
+      "canonical_unit": "g",
+      "daily_value_key": "total_fat",
+      "display_multiplier": 1,
+      "display_unit": "g",
+      "label": "Total fat"
+    },
+    "trans_fat": {
+      "canonical_unit": "g",
+      "daily_value_key": null,
+      "display_multiplier": 1,
+      "display_unit": "g",
+      "label": "Trans fat"
+    },
+    "vitamin_a": {
+      "canonical_unit": "g",
+      "daily_value_key": "vitamin_a",
+      "display_multiplier": 1000000,
+      "display_unit": "mcg",
+      "label": "Vitamin A"
+    },
+    "vitamin_b12": {
+      "canonical_unit": "g",
+      "daily_value_key": "vitamin_b12",
+      "display_multiplier": 1000000,
+      "display_unit": "mcg",
+      "label": "Vitamin B12"
+    },
+    "vitamin_c": {
+      "canonical_unit": "g",
+      "daily_value_key": "vitamin_c",
+      "display_multiplier": 1000,
+      "display_unit": "mg",
+      "label": "Vitamin C"
+    },
+    "vitamin_d": {
+      "canonical_unit": "g",
+      "daily_value_key": "vitamin_d",
+      "display_multiplier": 1000000,
+      "display_unit": "mcg",
+      "label": "Vitamin D"
+    },
+    "vitamin_e": {
+      "canonical_unit": "g",
+      "daily_value_key": "vitamin_e",
+      "display_multiplier": 1000,
+      "display_unit": "mg",
+      "label": "Vitamin E"
+    },
+    "vitamin_k": {
+      "canonical_unit": "g",
+      "daily_value_key": "vitamin_k",
+      "display_multiplier": 1000000,
+      "display_unit": "mcg",
+      "label": "Vitamin K"
+    },
+    "zinc": {
+      "canonical_unit": "g",
+      "daily_value_key": "zinc",
+      "display_multiplier": 1000,
+      "display_unit": "mg",
+      "label": "Zinc"
+    }
+  },
+  "schema": "nutricheck-data-v1.nutrients",
+  "unit_rule": "Ingredient files store values in each nutrient canonical_unit. Use display_multiplier for UI display."
+}
